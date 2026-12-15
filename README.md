@@ -6,13 +6,15 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.18 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/Alfa-Setup-0.1.18.exe) |
-| Android 9+ | 0.1.9 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/Alfa-Android-0.1.9.apk) |
+| Windows x64 | 0.1.19 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/Alfa-Setup-0.1.19.exe) |
+| Android 9+ | 0.1.10 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/Alfa-Android-0.1.10.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.18-android.0.1.9) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.19-android.0.1.10) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 <a id="ru"></a>
 ## Русский
+
+**Язык интерфейса** можно выбрать в разделе «Настройки → Оформление → Язык». В системном режиме «Альфа» выбирает русский для русскоязычной системы и английский для остальных. В Windows после смены языка перезапустите браузер. На Android язык меняется сразу.
 
 **«Альфа»** — браузер для Windows и Android. Закрепи важные вкладки, добавь любимые сайты на главную и продолжай работу после перезапуска.
 
@@ -40,6 +42,8 @@
 
 <a id="en"></a>
 ## English
+
+**Interface language** is under Settings → Appearance → Language. System mode uses Russian if the system language is Russian and English otherwise. Restart Alfa on Windows after changing the language. On Android the change takes effect immediately.
 
 **Alfa Browser** is a web browser for Windows and Android. Pin important tabs, add favorite sites to your start page and pick up where you left off after a restart.
 
