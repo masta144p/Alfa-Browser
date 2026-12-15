@@ -1,8 +1,12 @@
-<p align="center"><img src="Alfa-Icon.png" width="128" alt="Альфа / Alfa Browser"></p>
-<h1 align="center">Браузер «Альфа» / Alfa Browser</h1>
-<p align="center"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-FullHD.mp4">Видео / Video · Full HD</a></p>
+<p align="center"><a href="https://masta144p.github.io/Alfa-Browser/"><img src="alfa-cover.png" width="640" alt="Браузер «Альфа» / Alfa Browser · Windows &amp; Android"></a></p>
+
+<p align="center"><strong><a href="#ru">Русский</a>　·　<a href="#en">English</a>　·　<a href="https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-FullHD.mp4">▶ Видео / Video · Full HD</a></strong></p>
+
+<p align="center"><a href="https://masta144p.github.io/Alfa-Browser/">Сайт проекта</a>　·　<a href="https://masta144p.github.io/Alfa-Browser/en.html">Project website</a>　·　<a href="https://github.com/masta144p/Alfa-Browser/issues">Обратная связь / Feedback</a></p>
 
 ## Скачать / Download
+
+**Предварительный выпуск · Pre-release**
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
@@ -10,6 +14,14 @@
 | Android 9+ | 0.1.10 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/Alfa-Android-0.1.10.apk) |
 
 [Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.19-android.0.1.10) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+
+### Интерфейс Windows / Windows preview
+
+| Поиск · Search | Оформление · Appearance | Данные · Privacy |
+| :---: | :---: | :---: |
+| [![Подсказки поиска / Search suggestions](Alfa-Suggestions.png)](Alfa-Suggestions.png) | [![Настройки / Settings](Alfa-Settings.png)](Alfa-Settings.png) | [![Данные и поведение / Data and behavior](Alfa-Data.png)](Alfa-Data.png) |
+
+---
 
 <a id="ru"></a>
 ## Русский
@@ -37,6 +49,8 @@
 Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
 
 [Сообщить об ошибке](https://github.com/masta144p/Alfa-Browser/issues) — укажи версию браузера, систему и шаги для повторения. Удали личные данные со скриншотов.
+
+---
 
 ---
 
