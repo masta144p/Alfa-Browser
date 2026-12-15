@@ -6,10 +6,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.17 | [Скачать ZIP / Download ZIP](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/Alfa-Setup-0.1.17.zip) |
-| Android 9+ | 0.1.8 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/Alfa-Android-0.1.8.apk) |
+| Windows x64 | 0.1.18 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/Alfa-Setup-0.1.18.exe) |
+| Android 9+ | 0.1.9 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/Alfa-Android-0.1.9.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.17-android.0.1.8) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.18-android.0.1.9) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.18-android.0.1.9/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 <a id="ru"></a>
 ## Русский
@@ -22,11 +22,15 @@
 - **Подключение.** Настрой прокси и проверь скорость интернета прямо в браузере.
 - **Быстрый доступ.** В Windows сворачивай браузер в трей. На Android добавь виджет поиска на главный экран.
 
+### Загрузки
+
+В Windows нажми **↓** на панели или **Ctrl + J**, чтобы увидеть прогресс, отменить загрузку или открыть папку. На Android выбери **Меню → Загрузки**. Системный менеджер скачивает по прямым ссылкам HTTP и HTTPS без cookies сайта. В окне прокси на Android скачивание отключено. Файлы остаются на устройстве после закрытия приватного окна.
+
 ### Установка и обновления
 
-Сборки предварительные. В Windows распакуй ZIP и запусти установщик. На Android открой APK на телефоне или планшете. Если у тебя более старая версия, установи обновление вручную поверх неё.
+Сборки предварительные. В Windows запусти установщик EXE. На Android открой APK на телефоне или планшете. Если у тебя более старая версия, установи обновление вручную поверх неё.
 
-Начиная с этих версий, при запуске в обычном режиме «Альфа» проверяет выпуски на GitHub, включая предварительные. Результат сохраняется на сутки. В настройках можно отключить автопроверку или запустить её вручную. GitHub видит IP-адрес подключения. Установку запускаешь ты.
+При запуске в обычном режиме «Альфа» проверяет выпуски на GitHub, включая предварительные. Результат сохраняется на сутки. В настройках можно отключить автопроверку или запустить её вручную. GitHub видит IP-адрес подключения. Установку запускаешь ты.
 
 Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
 
@@ -45,11 +49,15 @@
 - **Connection.** Configure a proxy and test your internet speed directly in the browser.
 - **Quick access.** Minimize Alfa to the Windows system tray or add the search widget to your Android home screen.
 
+### Downloads
+
+On Windows, click **↓** on the toolbar or press **Ctrl + J** to check progress, cancel a download or open its folder. On Android, choose **Menu → Downloads**. Android handles direct HTTP and HTTPS links without site cookies. Downloads are disabled in Android proxy windows. Files remain on your device after private browsing ends.
+
 ### Installation and updates
 
-These are preview builds. On Windows, extract the ZIP and run the installer. On Android, open the APK on your phone or tablet. If you have an older version, install this update manually over it.
+These are preview builds. On Windows, run the EXE installer. On Android, open the APK on your phone or tablet. If you have an older version, install this update manually over it.
 
-Starting with these versions, Alfa checks GitHub for releases, including previews, when you launch it in regular mode. Results are cached for 24 hours. You can disable automatic checks or run a manual check in Settings. GitHub sees your connection’s IP address. You decide when to install an update.
+Alfa checks GitHub for releases, including previews, when you launch it in regular mode. Results are cached for 24 hours. You can disable automatic checks or run a manual check in Settings. GitHub sees your connection’s IP address. You decide when to install an update.
 
 Private windows keep visits out of Alfa’s history. Public proxies do not guarantee privacy. Avoid entering passwords or payment details while using them.
 
