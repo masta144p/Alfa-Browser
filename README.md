@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.19 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/Alfa-Setup-0.1.19.exe) |
-| Android 9+ | 0.1.10 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/Alfa-Android-0.1.10.apk) |
+| Windows x64 | 0.1.20 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/Alfa-Setup-0.1.20.exe) |
+| Android 9+ | 0.1.11 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/Alfa-Android-0.1.11.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.19-android.0.1.10) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.19-android.0.1.10/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.20-android.0.1.11) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -25,6 +25,8 @@
 
 <a id="ru"></a>
 ## Русский
+
+**Вкладки и оформление.** Перетаскивайте вкладки мышью или удерживайте название вкладки на Android перед перемещением. В разделе «Оформление» выберите «Своё» для темы или акцента. Для новой вкладки можно выбрать один из трёх фонов или своё изображение.
 
 **Язык интерфейса** можно выбрать в разделе «Настройки → Оформление → Язык». В системном режиме «Альфа» выбирает русский для русскоязычной системы и английский для остальных. В Windows после смены языка перезапустите браузер. На Android язык меняется сразу.
 
@@ -56,6 +58,8 @@
 
 <a id="en"></a>
 ## English
+
+**Tabs and appearance.** Drag tabs to reorder them. On Android, press and hold a tab title first. In Appearance, choose Custom for the theme or accent and pick one of three backgrounds or your own image for new tabs.
 
 **Interface language** is under Settings → Appearance → Language. System mode uses Russian if the system language is Russian and English otherwise. Restart Alfa on Windows after changing the language. On Android the change takes effect immediately.
 
