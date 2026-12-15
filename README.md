@@ -1,33 +1,56 @@
-<p align="center"><img src="Alfa-Icon.png" width="128" alt="Логотип Альфы"></p>
+<p align="center"><img src="Alfa-Icon.png" width="128" alt="Альфа / Alfa Browser"></p>
+<h1 align="center">Браузер «Альфа» / Alfa Browser</h1>
+<p align="center"><a href="#ru">Русский</a> · <a href="#en">English</a> · <a href="https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-FullHD.mp4">Видео / Video · Full HD</a></p>
 
-# Альфа
+## Скачать / Download
 
-Браузер для Windows и Android с блокировкой рекламы, приватным режимом и настраиваемым интерфейсом.
-
-## Скачать
-
-[**Все выпуски**](https://github.com/masta144p/Alfa-Browser/releases) · [**Видеобзор в Full HD**](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-FullHD.mp4)
-
-| Платформа | Файл | Установка |
+| Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | [Alfa-Setup-0.1.16.zip](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-Setup-0.1.16.zip) | Распакуй архив и запусти установщик |
-| Android | [Alfa-Android-0.1.7.apk](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/Alfa-Android-0.1.7.apk) | Открой APK на телефоне или планшете |
+| Windows x64 | 0.1.17 | [Скачать ZIP / Download ZIP](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/Alfa-Setup-0.1.17.zip) |
+| Android 9+ | 0.1.8 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/Alfa-Android-0.1.8.apk) |
 
-[Контрольные суммы SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.16-android.0.1.7/SHA256SUMS.txt)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.17-android.0.1.8) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.17-android.0.1.8/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
-## Возможности
+<a id="ru"></a>
+## Русский
 
-- Выбор поисковой системы и подсказки при вводе
-- Восстановление вкладок и быстрые ссылки на главной странице
-- Темы, цветовые акценты и масштаб страниц
-- Управление историей, автозаполнением и паролями
-- Настройка прокси и проверка скорости соединения
-- Сворачивание в трей на Windows и виджет поиска на Android
+**«Альфа»** — браузер для Windows и Android. Закрепи важные вкладки, добавь любимые сайты на главную и продолжай работу после перезапуска.
 
-## Конфиденциальность
+- **Поиск.** Выбери DuckDuckGo, Яндекс, Google или Brave Search и настрой подсказки.
+- **Оформление.** Меняй тему, цвет акцента и масштаб. В Windows вкладки можно разместить сверху, снизу или сбоку.
+- **Конфиденциальность.** Блокируй рекламу, управляй историей и открывай приватные окна. Встроенный менеджер паролей сохраняет данные входа с твоего разрешения.
+- **Подключение.** Настрой прокси и проверь скорость интернета прямо в браузере.
+- **Быстрый доступ.** В Windows сворачивай браузер в трей. На Android добавь виджет поиска на главный экран.
 
-Приватное окно не добавляет посещения в журнал «Альфы». Оно не скрывает сетевую активность от провайдера. Открытые прокси не гарантируют конфиденциальность.
+### Установка и обновления
 
-## Обратная связь
+Сборки предварительные. В Windows распакуй ZIP и запусти установщик. На Android открой APK на телефоне или планшете. Если у тебя более старая версия, установи обновление вручную поверх неё.
 
-Это предварительные версии. Сообщить об ошибке можно через **Issues**. Укажи версию браузера, операционную систему и шаги для повторения ошибки. Удали со скриншотов личные данные.
+Начиная с этих версий, при запуске в обычном режиме «Альфа» проверяет выпуски на GitHub, включая предварительные. Результат сохраняется на сутки. В настройках можно отключить автопроверку или запустить её вручную. GitHub видит IP-адрес подключения. Установку запускаешь ты.
+
+Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
+
+[Сообщить об ошибке](https://github.com/masta144p/Alfa-Browser/issues) — укажи версию браузера, систему и шаги для повторения. Удали личные данные со скриншотов.
+
+---
+
+<a id="en"></a>
+## English
+
+**Alfa Browser** is a web browser for Windows and Android. Pin important tabs, add favorite sites to your start page and pick up where you left off after a restart.
+
+- **Search.** Choose DuckDuckGo, Yandex, Google or Brave Search and adjust search suggestions.
+- **Appearance.** Customize the theme, accent color and zoom level. On Windows, place tabs at the top, bottom or side of the window.
+- **Privacy.** Block ads, manage browsing history and open private windows. The built-in password manager saves sign-in details with your permission.
+- **Connection.** Configure a proxy and test your internet speed directly in the browser.
+- **Quick access.** Minimize Alfa to the Windows system tray or add the search widget to your Android home screen.
+
+### Installation and updates
+
+These are preview builds. On Windows, extract the ZIP and run the installer. On Android, open the APK on your phone or tablet. If you have an older version, install this update manually over it.
+
+Starting with these versions, Alfa checks GitHub for releases, including previews, when you launch it in regular mode. Results are cached for 24 hours. You can disable automatic checks or run a manual check in Settings. GitHub sees your connection’s IP address. You decide when to install an update.
+
+Private windows keep visits out of Alfa’s history. Public proxies do not guarantee privacy. Avoid entering passwords or payment details while using them.
+
+[Report a bug](https://github.com/masta144p/Alfa-Browser/issues) with your browser version, operating system and steps to reproduce the issue. Remove personal data from screenshots.
