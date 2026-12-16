@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.20 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/Alfa-Setup-0.1.20.exe) |
-| Android 9+ | 0.1.11 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/Alfa-Android-0.1.11.apk) |
+| Windows x64 | 0.1.22 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.22-android.0.1.13/Alfa-Setup-0.1.22.exe) |
+| Android 9+ | 0.1.13 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.22-android.0.1.13/Alfa-Android-0.1.13.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.20-android.0.1.11) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.20-android.0.1.11/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.22-android.0.1.13) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.22-android.0.1.13/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
