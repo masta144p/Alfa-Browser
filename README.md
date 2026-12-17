@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.23 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.23-android.0.1.14/Alfa-Setup-0.1.23.exe) |
-| Android 9+ | 0.1.14 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.23-android.0.1.14/Alfa-Android-0.1.14.apk) |
+| Windows x64 | 0.1.24 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/Alfa-Setup-0.1.24.exe) |
+| Android 9+ | 0.1.15 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/Alfa-Android-0.1.15.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.23-android.0.1.14) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.23-android.0.1.14/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.24-android.0.1.15) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -44,7 +44,7 @@
 
 ### Установка и обновления
 
-Сборки предварительные. В Windows запусти установщик EXE. На Android открой APK на телефоне или планшете. Если у тебя более старая версия, установи обновление вручную поверх неё.
+Сборки предварительные. В Windows запусти установщик EXE. На Android открой APK на телефоне или планшете. Если у тебя Windows 0.1.23 или Android 0.1.14, проверь обновления в настройках «Альфы». Поверх более старых версий установи этот выпуск вручную.
 
 При запуске в обычном режиме «Альфа» проверяет выпуски на GitHub, включая предварительные. Результат сохраняется на сутки. В настройках можно отключить автопроверку или запустить её вручную. GitHub видит IP-адрес подключения. Нажми «Обновить», и браузер скачает установщик и проверит SHA-256. В Windows закрой остальные окна «Альфы» перед обновлением. После установки браузер перезапустится. На Android подтверди установку в системном окне.
 
@@ -77,7 +77,7 @@ On Windows, click **↓** on the toolbar or press **Ctrl + J** to check progress
 
 ### Installation and updates
 
-These are preview builds. On Windows, run the EXE installer. On Android, open the APK on your phone or tablet. If you have an older version, install this update manually over it.
+These are preview builds. On Windows, run the EXE installer. On Android, open the APK on your phone or tablet. On Windows 0.1.23 or Android 0.1.14, check for updates in Alfa settings. For earlier versions, install this update manually over your existing copy.
 
 Alfa checks GitHub for releases, including previews, when you launch it in regular mode. Results are cached for 24 hours. You can disable automatic checks or run a manual check in Settings. GitHub sees your connection’s IP address. Choose Update to download and verify the installer against its SHA-256 digest. On Windows, close other Alfa windows first. Alfa will restart after installation. On Android, confirm the update in the system dialog.
 
