@@ -6,14 +6,14 @@
 
 ## Скачать / Download
 
-**Предварительный выпуск · Pre-release**
+**Текущий выпуск · Current release**
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.24 | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/Alfa-Setup-0.1.24.exe) |
-| Android 9+ | 0.1.15 | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/Alfa-Android-0.1.15.apk) |
+| Windows x64 | 0.1.43К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.43-android.0.1.29/Alfa-Setup-0.1.43.exe) |
+| Android 9+ | 0.1.29К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.43-android.0.1.29/Alfa-Android-0.1.29.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.24-android.0.1.15) · [SHA-256](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.24-android.0.1.15/SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.43-android.0.1.29) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,13 +26,17 @@
 <a id="ru"></a>
 ## Русский
 
+**YouTube и Telegram без VPN.** В Windows и Android встроенный Tor заменил «Поток». Нажми «ТОР» на панели браузера в Windows или в меню обычного окна на Android. Дождись подключения и открой YouTube или веб-версию Telegram. Режим работает только в «Альфе». Скорость и доступность сайтов зависят от сети и самого сервиса.
+
+Перед переключением сохрани введённые данные и дождись завершения загрузок. После подключения к Tor соцсети могут попросить тебя снова войти в аккаунт. На ПК «Альфа» использует для Tor отдельный профиль. Когда ты выключишь «ТОР», браузер вернётся к обычному профилю. На Android сохраняются файлы cookie обычного профиля.
+
 **Вкладки и оформление.** Перетаскивайте вкладки мышью или удерживайте название вкладки на Android перед перемещением. В разделе «Оформление» выберите «Своё» для темы или акцента. Для новой вкладки можно выбрать один из трёх фонов или своё изображение.
 
 **Язык интерфейса** можно выбрать в разделе «Настройки → Оформление → Язык». В системном режиме «Альфа» выбирает русский для русскоязычной системы и английский для остальных. В Windows после смены языка перезапустите браузер. На Android язык меняется сразу.
 
 **«Альфа»** — браузер для Windows и Android. Закрепи важные вкладки, добавь любимые сайты на главную и продолжай работу после перезапуска.
 
-- **Поиск.** Выбери DuckDuckGo, Яндекс, Google или Brave Search и настрой подсказки.
+- **Поиск.** Выбери DuckDuckGo, Яндекс, Google или Brave Search и настрой подсказки. Если выбран Яндекс, на время работы через Tor его заменит DuckDuckGo. При отключении «ТОР» вернётся Яндекс. Другие поисковики не меняются.
 - **Оформление.** Меняй тему, цвет акцента и масштаб. В Windows вкладки можно разместить сверху, снизу или сбоку.
 - **Конфиденциальность.** Блокируй рекламу, управляй историей и открывай приватные окна. Встроенный менеджер паролей сохраняет данные входа с твоего разрешения.
 - **Подключение.** Настрой прокси и проверь скорость интернета прямо в браузере.
@@ -44,9 +48,9 @@
 
 ### Установка и обновления
 
-Сборки предварительные. В Windows запусти установщик EXE. На Android открой APK на телефоне или планшете. Если у тебя Windows 0.1.23 или Android 0.1.14, проверь обновления в настройках «Альфы». Поверх более старых версий установи этот выпуск вручную.
+В Windows x64 закрой все окна «Альфы», включая скрытые в трее, и запусти установщик EXE. Для работы нужен Microsoft Edge WebView2 Runtime. В настройках «Альфы» можно проверить обновления или отключить автоматическую проверку. При проверке GitHub видит IP-адрес подключения. Перед установкой обновления «Альфа» проверяет SHA-256 файла.
 
-При запуске в обычном режиме «Альфа» проверяет выпуски на GitHub, включая предварительные. Результат сохраняется на сутки. В настройках можно отключить автопроверку или запустить её вручную. GitHub видит IP-адрес подключения. Нажми «Обновить», и браузер скачает установщик и проверит SHA-256. В Windows закрой остальные окна «Альфы» перед обновлением. После установки браузер перезапустится. На Android подтверди установку в системном окне.
+На Android 9 или новее открой APK и подтверди установку. Для обновления установи новый APK поверх текущей версии вручную. Для «ТОР» нужен Android System WebView с поддержкой настройки прокси.
 
 Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
 
@@ -59,13 +63,17 @@
 <a id="en"></a>
 ## English
 
+**YouTube and Telegram without a VPN.** Built-in Tor replaces Stream on Windows and Android. Select “TOR” on the Windows toolbar or in the menu of a regular window on Android. Wait for the connection, then open YouTube or Telegram Web. Tor works only inside Alfa. Speed and availability depend on your network and the service.
+
+Save your work and let downloads finish before switching. Social networks may ask you to sign in again when you connect to Tor. On Windows, Alfa uses a separate profile for Tor and restores your regular profile when you turn Tor off. On Android, Alfa keeps cookies from the regular profile.
+
 **Tabs and appearance.** Drag tabs to reorder them. On Android, press and hold a tab title first. In Appearance, choose Custom for the theme or accent and pick one of three backgrounds or your own image for new tabs.
 
 **Interface language** is under Settings → Appearance → Language. System mode uses Russian if the system language is Russian and English otherwise. Restart Alfa on Windows after changing the language. On Android the change takes effect immediately.
 
 **Alfa Browser** is a web browser for Windows and Android. Pin important tabs, add favorite sites to your start page and pick up where you left off after a restart.
 
-- **Search.** Choose DuckDuckGo, Yandex, Google or Brave Search and adjust search suggestions.
+- **Search.** Choose DuckDuckGo, Yandex, Google or Brave Search and adjust search suggestions. If you use Yandex, Alfa temporarily switches to DuckDuckGo while Tor is on. Turning Tor off restores Yandex. All other search engines stay as they are.
 - **Appearance.** Customize the theme, accent color and zoom level. On Windows, place tabs at the top, bottom or side of the window.
 - **Privacy.** Block ads, manage browsing history and open private windows. The built-in password manager saves sign-in details with your permission.
 - **Connection.** Configure a proxy and test your internet speed directly in the browser.
@@ -77,9 +85,9 @@ On Windows, click **↓** on the toolbar or press **Ctrl + J** to check progress
 
 ### Installation and updates
 
-These are preview builds. On Windows, run the EXE installer. On Android, open the APK on your phone or tablet. On Windows 0.1.23 or Android 0.1.14, check for updates in Alfa settings. For earlier versions, install this update manually over your existing copy.
+On Windows x64, close all Alfa windows, including any in the system tray, and run the EXE installer. Alfa requires Microsoft Edge WebView2 Runtime. You can check for updates or turn off automatic checks in Settings. GitHub sees your IP address during these checks. Alfa verifies the installer’s SHA-256 digest before installing an update.
 
-Alfa checks GitHub for releases, including previews, when you launch it in regular mode. Results are cached for 24 hours. You can disable automatic checks or run a manual check in Settings. GitHub sees your connection’s IP address. Choose Update to download and verify the installer against its SHA-256 digest. On Windows, close other Alfa windows first. Alfa will restart after installation. On Android, confirm the update in the system dialog.
+On Android 9 or later, open the APK and confirm installation. To update, manually install the new APK over the existing version. Tor requires Android System WebView with support for proxy overrides.
 
 Private windows keep visits out of Alfa’s history. Public proxies do not guarantee privacy. Avoid entering passwords or payment details while using them.
 
