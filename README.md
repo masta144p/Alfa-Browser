@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.43К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.43-android.0.1.29/Alfa-Setup-0.1.43.exe) |
-| Android 9+ | 0.1.29К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.43-android.0.1.29/Alfa-Android-0.1.29.apk) |
+| Windows x64 | 0.1.44К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.44-android.0.1.30/Alfa-Setup-0.1.44.exe) |
+| Android 9+ | 0.1.30К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.44-android.0.1.30/Alfa-Android-0.1.30.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.43-android.0.1.29) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.44-android.0.1.30) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -48,9 +48,13 @@
 
 ### Установка и обновления
 
-В Windows x64 закрой все окна «Альфы», включая скрытые в трее, и запусти установщик EXE. Для работы нужен Microsoft Edge WebView2 Runtime. В настройках «Альфы» можно проверить обновления или отключить автоматическую проверку. При проверке GitHub видит IP-адрес подключения. Перед установкой обновления «Альфа» проверяет SHA-256 файла.
+В обычном окне без ТОР и прокси «Альфа» проверяет обновления каждые 6 часов. Можно запустить проверку вручную или отключить автопроверку в настройках. Перед установкой браузер сверяет SHA-256 файла с данными GitHub. Установка требует подтверждения. GitHub видит IP-адрес подключения.
 
-На Android 9 или новее открой APK и подтверди установку. Для обновления установи новый APK поверх текущей версии вручную. Для «ТОР» нужен Android System WebView с поддержкой настройки прокси.
+**Щит** использует часть сетевых и косметических правил AdGuard, включая отдельный список мобильной рекламы на Android. Можно добавить исключение для конкретного сайта. «Щит» загружает списки с filters.adtidy.org раз в 12 часов. Сервер видит IP-адрес подключения. Адреса посещённых страниц ему не передаются.
+
+В Windows x64 закрой все окна «Альфы», включая скрытые в трее, и запусти установщик EXE. Для работы нужен Microsoft Edge WebView2 Runtime. При запуске «Альфа» открывает новую вкладку. Закреплённые страницы загружаются при выборе.
+
+На Android 9 или новее установи новый APK поверх текущей версии. При переходе с 0.1.29К это нужно сделать вручную. Дальше «Альфа» сможет сообщать о новых версиях. Установку нужно подтвердить. Для «ТОР» нужен Android System WebView с поддержкой настройки прокси.
 
 Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
 
@@ -85,9 +89,13 @@ On Windows, click **↓** on the toolbar or press **Ctrl + J** to check progress
 
 ### Installation and updates
 
-On Windows x64, close all Alfa windows, including any in the system tray, and run the EXE installer. Alfa requires Microsoft Edge WebView2 Runtime. You can check for updates or turn off automatic checks in Settings. GitHub sees your IP address during these checks. Alfa verifies the installer’s SHA-256 digest before installing an update.
+In a regular window without Tor or a proxy, Alfa checks for updates every 6 hours. You can check manually or turn automatic checks off in Settings. Alfa verifies the SHA-256 digest from GitHub before installation. You decide when to install. GitHub sees the IP address used for these checks.
 
-On Android 9 or later, open the APK and confirm installation. To update, manually install the new APK over the existing version. Tor requires Android System WebView with support for proxy overrides.
+**Shield** supports a subset of AdGuard network and cosmetic rules, including a mobile ads list on Android. You can create exceptions for individual sites. Shield fetches lists from filters.adtidy.org every 12 hours. The server sees the connection IP address. Alfa does not send it the addresses of pages you visit.
+
+On Windows x64, close all Alfa windows, including any in the system tray, and run the EXE installer. Alfa requires Microsoft Edge WebView2 Runtime. Alfa starts with a new tab. Pinned tabs load when selected.
+
+On Android 9 or later, install the new APK over your existing app. Upgrading from 0.1.29К requires this manual step once. Alfa can then notify you of new versions. You confirm each installation. Tor requires Android System WebView with support for proxy overrides.
 
 Private windows keep visits out of Alfa’s history. Public proxies do not guarantee privacy. Avoid entering passwords or payment details while using them.
 
