@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://masta144p.github.io/Alfa-Browser/</loc></url>
-<url><loc>https://masta144p.github.io/Alfa-Browser/en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/windows.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/windows-en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/android.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/android-en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/shield.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/shield-en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/privacy.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/privacy-en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/tab-lock.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/tab-lock-en.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/appearance.html</loc></url>
+  <url><loc>https://masta144p.github.io/Alfa-Browser/appearance-en.html</loc></url>
 </urlset>
