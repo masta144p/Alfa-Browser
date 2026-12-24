@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.46К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.46-android.0.1.32/Alfa-Setup-0.1.46.exe) |
-| Android 9+ | 0.1.32К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.46-android.0.1.32/Alfa-Android-0.1.32.apk) |
+| Windows x64 | 0.1.47К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.47-android.0.1.33/Alfa-Setup-0.1.47.exe) |
+| Android 9+ | 0.1.33К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.47-android.0.1.33/Alfa-Android-0.1.33.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.46-android.0.1.32) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.47-android.0.1.33) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,9 +26,9 @@
 <a id="ru"></a>
 ## Русский
 
-**Windows 0.1.46К**. Круглые кнопки управления окном подстраиваются под выбранный цвет акцента. Если свернуть настройки, вместе с ними свернётся браузер. При возврате ты увидишь тот же раздел и введённый текст. В диалогах загрузок и обновления осталась только кнопка закрытия. Пока ТОР подключается, по переключателю движется молния, как на Android. На ПК также исправили оформление подсказок и поля ввода Алисы AI.
+**Windows 0.1.47К** и **Android 0.1.33К**. В Яндексе, Google, DuckDuckGo и Brave Search исправили белые панели со светлым текстом в подсказках, истории и карточках сайтов. В поиске по картинкам и видео сделали заметнее фильтры и быстрые подсказки. При переключении разделов «Альфа» повторно применяет выбранный фон.
 
-**Android 0.1.32К**. Оформление истории запросов и подсказок в Яндексе, Google, DuckDuckGo и Brave Search теперь следует теме «Альфы». В Алисе AI поправили поле ввода, кнопку добавления и выделение вкладки. Когда появится новая версия, нажми «Обновить» в настройках «Альфы» и подтверди установку в Android.
+Обновиться можно через настройки «Альфы» в обычном окне без ТОР и ручного прокси. На Android нажми «Обновить» и подтверди установку в системном окне.
 
 **«Щит»** на обеих платформах блокирует рекламу перед видео в некоторых встроенных плеерах.
 
@@ -73,9 +73,9 @@
 <a id="en"></a>
 ## English
 
-**Windows 0.1.46К**. Round window controls match your accent color. Minimizing Settings also minimizes the browser. When you return, Alfa restores the same section and the text you entered. The Downloads and Update dialogs still have only a Close button. A lightning bolt moves across the Tor switch while connecting, just as on Android. Search suggestions and the Alice AI input field also received styling fixes.
+**Windows 0.1.47К** and **Android 0.1.33К**. We fixed pale text on white suggestion panels, recent searches and site cards on Yandex, Google, DuckDuckGo and Brave Search. Filters and quick suggestions are clearer in image and video search. Alfa reapplies your chosen background when you switch sections.
 
-**Android 0.1.32К**. Recent searches and suggestions now follow your Alfa theme on Yandex, Google, DuckDuckGo and Brave Search. We also fixed the input field, attachment button and selected tab in Alice AI. When an update is available, tap “Update” in Alfa’s Settings and confirm installation in Android.
+Check for updates in Alfa’s Settings in a regular window with Tor and manual proxy turned off. On Android, tap “Update” and confirm installation in the system dialog.
 
 **Shield** blocks pre-roll ads in some embedded players on both platforms.
 
