@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.45К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.45-android.0.1.31/Alfa-Setup-0.1.45.exe) |
-| Android 9+ | 0.1.31К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.45-android.0.1.31/Alfa-Android-0.1.31.apk) |
+| Windows x64 | 0.1.46К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.46-android.0.1.32/Alfa-Setup-0.1.46.exe) |
+| Android 9+ | 0.1.32К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.46-android.0.1.32/Alfa-Android-0.1.32.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.45-android.0.1.31) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.46-android.0.1.32) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,11 +26,11 @@
 <a id="ru"></a>
 ## Русский
 
-**Windows 0.1.45К** снова запоминает обычные вкладки. При запуске открывается новая вкладка, сохранённые страницы загружаются по клику. Окно настроек можно растянуть за край или развернуть двойным щелчком по заголовку.
+**Windows 0.1.46К**. Круглые кнопки управления окном подстраиваются под выбранный цвет акцента. Если свернуть настройки, вместе с ними свернётся браузер. При возврате ты увидишь тот же раздел и введённый текст. В диалогах загрузок и обновления осталась только кнопка закрытия. Пока ТОР подключается, по переключателю движется молния, как на Android. На ПК также исправили оформление подсказок и поля ввода Алисы AI.
 
-**Android 0.1.31К** поддерживает отдельное подключение Tor в приватном окне. Если в обычном окне Tor уже включён, приватное окно подключится самостоятельно. При восстановлении вкладок «Альфа» пропускает повреждённые записи и открывает остальные.
+**Android 0.1.32К**. Оформление истории запросов и подсказок в Яндексе, Google, DuckDuckGo и Brave Search теперь следует теме «Альфы». В Алисе AI поправили поле ввода, кнопку добавления и выделение вкладки. Когда появится новая версия, нажми «Обновить» в настройках «Альфы» и подтверди установку в Android.
 
-**«Щит»** на обеих платформах блокирует ещё один скрипт, который запускает рекламу перед видео в некоторых плеерах.
+**«Щит»** на обеих платформах блокирует рекламу перед видео в некоторых встроенных плеерах.
 
 **YouTube и Telegram без VPN.** Нажми «ТОР» на панели браузера в Windows или в меню «Альфы» на Android. На телефоне переключатель есть и в обычном, и в приватном окне. Дождись подключения и открой YouTube или веб-версию Telegram. Режим работает только в «Альфе». Скорость и доступность сайтов зависят от сети и самого сервиса.
 
@@ -60,7 +60,7 @@
 
 В Windows x64 закрой все окна «Альфы», включая скрытые в трее, и запусти установщик EXE. Для работы нужен Microsoft Edge WebView2 Runtime. При запуске «Альфа» открывает новую вкладку. Сохранённые и закреплённые страницы загружаются при выборе.
 
-На Android 9 или новее установи новый APK поверх текущей версии. Если у тебя версия 0.1.29К, для первого обновления скачай APK вручную. После этого новые версии можно проверять в настройках. Для «ТОР» нужен Android System WebView с поддержкой настройки прокси.
+На Android 9 или новее «Альфа» по умолчанию проверяет обновления в обычном окне без ТОР и прокси. Когда появится новая версия, открой настройки, нажми «Обновить» и подтверди установку в Android. Если кнопки нет или загрузка не удалась, скачай APK с сайта и установи его поверх текущей версии. Для «ТОР» нужен Android System WebView с поддержкой настройки прокси.
 
 Приватное окно не добавляет посещения в историю «Альфы». Открытые прокси не гарантируют конфиденциальность. Не вводи через них пароли и платёжные данные.
 
@@ -73,11 +73,11 @@
 <a id="en"></a>
 ## English
 
-**Windows 0.1.45К** restores your previous tabs on startup. Alfa opens a new tab in front and loads saved pages when you select them. Drag an edge of Settings to resize the window or double-click the title bar to maximize it.
+**Windows 0.1.46К**. Round window controls match your accent color. Minimizing Settings also minimizes the browser. When you return, Alfa restores the same section and the text you entered. The Downloads and Update dialogs still have only a Close button. A lightning bolt moves across the Tor switch while connecting, just as on Android. Search suggestions and the Alice AI input field also received styling fixes.
 
-**Android 0.1.31К** supports a separate Tor connection in private windows. If Tor is on in your regular window, the private window connects automatically. When restoring regular tabs, Alfa skips damaged entries and loads the rest.
+**Android 0.1.32К**. Recent searches and suggestions now follow your Alfa theme on Yandex, Google, DuckDuckGo and Brave Search. We also fixed the input field, attachment button and selected tab in Alice AI. When an update is available, tap “Update” in Alfa’s Settings and confirm installation in Android.
 
-**Shield** on both platforms blocks another script that plays ads before videos in embedded players.
+**Shield** blocks pre-roll ads in some embedded players on both platforms.
 
 **YouTube and Telegram without a VPN.** Select “TOR” on the Windows toolbar or open the menu and select “TOR” in a regular or private window on Android. Wait for the connection, then open YouTube or Telegram Web. Tor works only inside Alfa. Speed and availability depend on your network and the service.
 
@@ -107,7 +107,7 @@ In a regular window without Tor or a proxy, Alfa checks for updates every 6 hour
 
 On Windows x64, close all Alfa windows, including any in the system tray, and run the EXE installer. Alfa requires Microsoft Edge WebView2 Runtime. Alfa starts with a new tab. Saved and pinned tabs load when selected.
 
-On Android 9 or later, install the new APK over your existing app. If you have 0.1.29К, download the APK manually for this upgrade. After that, you can check for updates in Settings. Tor requires Android System WebView with support for proxy overrides.
+On Android 9 or later, Alfa checks for updates by default in a regular window without Tor or a proxy. When a new version is available, open Settings, tap “Update” and confirm installation in Android. If the button is missing or the download fails, download the APK from the website and install it over the current version. Tor requires Android System WebView with support for proxy overrides.
 
 Private windows keep visits out of Alfa’s history. Public proxies do not guarantee privacy. Avoid entering passwords or payment details while using them.
 
