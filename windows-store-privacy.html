@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Альфа Браузер · Политика конфиденциальности | Alfa Browser · Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #11171b; color: #e5e9ec; font: 17px/1.65 "Segoe UI", system-ui, sans-serif }
+    main { max-width: 820px; margin: auto; padding: 0 clamp(18px, 5vw, 36px) 4rem; overflow-wrap: anywhere }
+    article { padding-top: clamp(24px, 6vw, 54px) }
+    article + article { border-top: 2px solid #ffd17d; margin-top: 3rem }
+    header { display: flex; flex-wrap: wrap; gap: .75rem; align-items: baseline; justify-content: space-between }
+    header strong { color: #ffd17d; font-size: .88rem; letter-spacing: .13em; text-transform: uppercase }
+    h1, h2 { color: #ffedcf; line-height: 1.2; text-wrap: balance }
+    h1 { margin: 1.35rem 0 .65rem; font-size: clamp(1.65rem, 5vw, 2.65rem); hyphens: auto }
+    h2 { border-top: 1px solid #354046; padding-top: 1.5rem; margin: 2rem 0 .85rem; font-size: 1.35rem }
+    p { margin: .85rem 0 }
+    .edition { margin-top: 0; font-size: .94rem; color: #bfcdd2 }
+    .intro { background: #1d272d; padding: 1rem 1.2rem; border-inline-start: 3px solid #ffd17d; border-radius: 0 .65rem .65rem 0 }
+    a { color: #ffd17d; text-underline-offset: .2em }
+    a:hover { color: #ffedcf }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+    li { margin-block: .55rem }
+    ul { padding-inline-start: 1.2rem }
+    li::marker { color: #ffd17d }
+    kbd { color: #ffedcf; font: 600 .95em "Segoe UI", system-ui, sans-serif; white-space: nowrap }
+    @media print {
+      body, .intro { color: #111; background: white }
+      .edition, header strong, h1, h2, a, kbd { color: #111 }
+      article + article { break-before: page; border: 0 }
+      header a { display: none }
+      h1, h2 { break-after: avoid }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <article id="ru" lang="ru" aria-labelledby="title-ru">
+    <header>
+      <strong>Альфа Браузер</strong>
+      <a href="#en" lang="en" hreflang="en">English</a>
+    </header>
+    <h1 id="title-ru">Политика конфиденциальности</h1>
+    <p class="edition">Версия для Windows из Microsoft Store · <time datetime="2026-12-24">24 декабря 2026 года</time></p>
+    <p class="intro">«Альфа» хранит профиль на твоём компьютере отдельно от версии с сайта. Браузер работает без учётной записи «Альфы». Разработчик не получает копию истории, вкладок или хранилища паролей. Когда ты открываешь страницы и пользуешься сетевыми функциями, данные получают сайты и службы, описанные ниже.</p>
+
+    <h2>Что остаётся на компьютере</h2>
+    <p>В обычном окне браузер сохраняет настройки, фон, ярлыки, закреплённые и открытые вкладки, исключения блокировщика и параметры подключения. Эти данные нужны для восстановления рабочего пространства. В историю попадают адреса страниц, в том числе запросы в адресах, заголовки и время посещения. Журнал загрузок содержит путь к файлу, время и состояние загрузки.</p>
+    <p>Для показа страниц «Альфа» использует Microsoft Edge WebView2. Его профиль может содержать файлы cookie, кэш, разрешённые данные сайтов, историю и сведения для входа. У обычного подключения и Tor разные профили WebView2. Сайты могут узнать тебя по данным своего профиля при следующем посещении.</p>
+    <p>Браузер защищает историю посещений, сохранённые вкладки и журнал загрузок средствами Windows, привязанными к текущей учётной записи. Часть настроек, в том числе адрес прокси, хранится в обычных файлах. Тот, кто работает под твоей учётной записью Windows, может получить доступ к данным браузера.</p>
+
+    <h2>Пароли и заполнение форм</h2>
+    <p>В разделе «Пароли» можно сохранить логины, пароли и по желанию контактные данные, включая имя, почту, телефон или адрес. Локальное хранилище шифруется с помощью мастер-пароля. Разработчик не может восстановить забытый мастер-пароль. При заполнении формы на соответствующем HTTPS-сайте страница может прочитать введённые данные ещё до отправки формы.</p>
+    <p>У WebView2 есть собственные функции сохранения паролей и автозаполнения. По умолчанию они отключены. Если их включить, эти данные хранятся отдельно от хранилища «Альфы».</p>
+
+    <h2>Сайты и поиск</h2>
+    <p>Сайты и встроенные в них службы могут получать IP-адрес подключения, сведения о браузере и устройстве, адрес запрошенной страницы, cookie, введённые данные и отправленные файлы. Даже локальный HTML-документ может обращаться к внешним ресурсам. «Альфа» отклоняет запросы разрешений WebView2 от сайтов, в том числе на доступ к камере, микрофону и геолокации.</p>
+    <p>Подсказки адресной строки «Альфы» формируются из локального словаря и, если разрешено, предыдущих запросов. При поиске запрос получает выбранная служба — Яндекс, Google, DuckDuckGo или Brave Search. Строка поиска на самой веб-странице работает по правилам сайта и может отправлять текст в процессе набора.</p>
+
+    <h2>Приватное окно, Tor и прокси</h2>
+    <p>Открой приватное окно сочетанием <kbd>Ctrl+Shift+N</kbd>. Оно использует режим InPrivate в WebView2. «Альфа» не добавляет эти посещения, вкладки и загрузки в обычные журналы и не использует хранилище паролей или автозаполнение. Закрой все приватные окна, чтобы завершить сеанс. Скачанные файлы, системные записи и технические данные подключения могут остаться на компьютере. Сайты и сеть по-прежнему видят обращения.</p>
+    <p>При включении Tor браузер может запросить адреса мостов у службы Tor Project с заданным кодом страны RU. Код не определяется по геолокации устройства. Службы подключения и входные узлы могут видеть IP-адрес и время соединения. Адреса мостов и технические данные Tor могут сохраняться локально.</p>
+    <p>При смене подключения страницы могут загрузиться заново. Если используется Яндекс, при включении Tor браузер может переключить поиск на DuckDuckGo и передать туда текущий запрос из открытой выдачи Яндекса. При отключении Tor запрос может повторно уйти в Яндекс. В обычном окне запись истории продолжает зависеть от твоих настроек.</p>
+    <p>Прокси настраивается в разделе «Прокси». Его оператор может видеть IP-адрес и адреса назначения. Прокси или выходной узел Tor может прочитать незашифрованный HTTP-трафик. Предпочитай HTTPS. Tor можно отключить в том же окне. Чтобы отказаться от своего прокси, очисти настройку и перезапусти браузер. Другие окна и служебные подключения могут использовать другой маршрут. Эти функции не гарантируют анонимности.</p>
+
+    <h2>Какие ещё службы получают данные</h2>
+    <p><strong>Фильтры рекламы.</strong> Блокировщик сверяет запросы с правилами на компьютере. В обычном окне без Tor и пользовательского прокси браузер может автоматически обновлять публичные списки AdGuard с filters.adtidy.org. Служба получает IP-адрес, технические заголовки и сведения о запрошенном списке. «Альфа» не передаёт ей адреса открытых вкладок и cookie сайтов. Исключение для сайта сохраняется локально и не отключает обновления списков.</p>
+    <p><strong>Скорость сети.</strong> Если ты запускаешь тест, браузер отправляет и получает тестовые данные через speed.cloudflare.com. Cloudflare видит IP-адрес и параметры соединения. Чтобы не выполнять эти запросы, не запускай тест.</p>
+    <p><strong>Microsoft.</strong> В WebView2 используется Microsoft Defender SmartScreen. Для проверки репутации сайтов и загрузок SmartScreen собирает и отправляет Microsoft сведения о посещаемых сайтах и загружаемых файлах. Они могут включать адреса страниц и данные об устройстве. WebView2 передаёт обязательные диагностические данные и может отправлять отчёты о сбоях. Параметры дополнительной диагностики доступны в разделе «Диагностика и отзывы» в Windows. Установку и обновления этой версии обеспечивает Microsoft Store. Для этого Microsoft может обрабатывать сведения об учётной записи и устройстве.</p>
+    <p>Подробнее о работе <a href="https://learn.microsoft.com/ru-ru/microsoft-edge/webview2/concepts/data-privacy#smartscreen">WebView2 и SmartScreen</a> и <a href="https://privacy.microsoft.com/ru-ru/privacystatement">обработке данных Microsoft</a>. Сроки хранения и способы удаления данных на стороне сайтов и служб определяются их собственными правилами.</p>
+
+    <h2>Как посмотреть и удалить данные</h2>
+    <ul>
+      <li><kbd>Ctrl+H</kbd> открывает историю. Можно удалить отдельные записи или очистить список. По мере роста файла «Альфа» сокращает старую историю. Отключение записи в разделе «Данные и поведение» сохраняет прежние записи, вкладки и данные сайтов.</li>
+      <li>В настройках поиска можно отключить подсказки адресной строки или оставить только словарь. В разделе «Пароли» можно удалить записи хранилища. Пароли и автозаполнение WebView2 очищаются отдельно в разделе «Данные и поведение».</li>
+      <li>Открой загрузки сочетанием <kbd>Ctrl+J</kbd> и выбери «Убрать завершённые». Сами файлы можно удалить в Проводнике.</li>
+      <li>Для удаления всего локального профиля закрой браузер и удали версию «Альфы» из Microsoft Store через раздел «Приложения» в параметрах Windows. Если доступна кнопка «Сбросить» в дополнительных параметрах приложения, можно воспользоваться ей. Сначала сохрани нужные данные. Будут потеряны и пароли в хранилище. Отдельно скачанные файлы и записи на сайтах сохранятся.</li>
+    </ul>
+
+    <h2>Связь с разработчиком</h2>
+    <p>По вопросам о данных или для запроса доступа, исправления или удаления переписки напиши на <a href="mailto:masta144p@yandex.ru">masta144p@yandex.ru</a>. Разработчик получает твой почтовый адрес, текст и вложения для обработки обращения. Почту обслуживает Яндекс. Не отправляй пароли и коды подтверждения. У разработчика нет удалённого доступа к твоему локальному профилю.</p>
+    <p><a href="https://masta144p.github.io/Alfa-Browser/">Сайт проекта</a> · <a href="#en" lang="en" hreflang="en">Read in English</a></p>
+  </article>
+
+  <article id="en" lang="en" aria-labelledby="title-en">
+    <header>
+      <strong>Alfa Browser</strong>
+      <a href="#ru" lang="ru" hreflang="ru">Русский</a>
+    </header>
+    <h1 id="title-en">Privacy policy</h1>
+    <p class="edition">Windows edition from Microsoft Store · <time datetime="2026-12-24">December 24, 2026</time></p>
+    <p class="intro">Alfa Browser keeps a profile on your computer separate from the website edition. You can use it without an Alfa account. The developer does not receive a copy of your history, tabs, or password vault. When you visit pages or use online features, the sites and services described below receive data.</p>
+
+    <h2>What stays on your computer</h2>
+    <p>Regular windows save settings, your background, shortcuts, pinned and open tabs, blocker exceptions, and connection settings to restore your workspace. History includes page addresses, including search terms in those addresses, page titles, and visit times. Download records include file paths, times, and transfer status.</p>
+    <p>Alfa Browser uses Microsoft Edge WebView2 to display pages. Its profile may contain cookies, cached content, site storage, history, and sign-in information. Regular and Tor connections use separate WebView2 profiles. A site may recognize you from data in the corresponding profile when you return.</p>
+    <p>Alfa Browser uses Windows protection tied to your current user account for browsing history, saved tabs, and download records. Some settings, including the proxy address, are stored in ordinary files. Anyone using your Windows account may be able to access browser data.</p>
+
+    <h2>Passwords and form filling</h2>
+    <p>Under Passwords, you can save usernames, passwords, and optional contact details such as your name, email, phone number, or address. A master password protects the encrypted local vault. The developer cannot recover a forgotten master password. When you fill a form on a matching HTTPS site, the page can read filled values even before you submit the form.</p>
+    <p>WebView2 has its own password saving and autofill features. Both are off by default. If you enable them, WebView2 stores those details separately from the Alfa Browser vault.</p>
+
+    <h2>Websites and search</h2>
+    <p>Sites and their embedded services may receive your connection’s IP address, browser and device information, the requested page address, cookies, information you enter, and files you upload. Even a local HTML document can request external resources. Alfa Browser denies site permission requests through WebView2, including requests to access the camera, microphone, and location.</p>
+    <p>The address bar uses a local dictionary and, if enabled, past searches for suggestions. When you run a search, your chosen provider receives the query. The options are Yandex, Google, DuckDuckGo, and Brave Search. A search box on a website follows that site’s rules and may send text as you type.</p>
+
+    <h2>Private windows, Tor, and proxies</h2>
+    <p>Press <kbd>Ctrl+Shift+N</kbd> to open a private window. It uses WebView2 InPrivate. Alfa Browser keeps private visits, tabs, and downloads out of its regular records and disables the password vault and autofill in this window. Close all private windows to end the session. Downloaded files, system records, and technical connection data may remain on your computer. Sites and network operators can still observe requests.</p>
+    <p>When you enable Tor, the browser may request bridge addresses from the Tor Project using the preset country code RU. The code is independent of your device location. Connection services and entry nodes may see your IP address and connection time. Bridge addresses and technical Tor data may be stored locally.</p>
+    <p>Changing the connection may reload pages. If you use Yandex, enabling Tor may switch search to DuckDuckGo and send the current query from an open Yandex results page to DuckDuckGo. Disabling Tor may resend that query to Yandex. Your history setting still applies in a regular window.</p>
+    <p>Set a proxy under Proxy. Its operator may see your IP address and destinations. A proxy or Tor exit node can read unencrypted HTTP traffic. Prefer HTTPS. Turn off Tor in the same window. To stop using a custom proxy, clear the setting and restart the browser. Other windows and service connections may take a different route. These features do not guarantee anonymity.</p>
+
+    <h2>Other services that receive data</h2>
+    <p><strong>Ad filters.</strong> The blocker checks requests against rules on your computer. In regular windows without Tor or a custom proxy, the browser may automatically refresh public AdGuard filter lists from filters.adtidy.org. The service receives the connection’s IP address, technical headers, and information about the requested list. Alfa Browser does not send the service your open tab addresses or site cookies. Site exceptions are local and do not disable list updates.</p>
+    <p><strong>Speed test.</strong> When you start a test, the browser sends and receives test data through speed.cloudflare.com. Cloudflare sees your IP address and connection details. You can avoid these requests by leaving the test off.</p>
+    <p><strong>Microsoft.</strong> WebView2 uses Microsoft Defender SmartScreen. To check site and file reputation, SmartScreen collects and sends Microsoft information about sites you visit and files you download. This can include page addresses and device details. WebView2 sends required diagnostic data and may send crash reports. You can manage optional diagnostics under Diagnostics &amp; feedback in Windows. Microsoft Store handles installation and updates for this edition. Microsoft may process account and device information for these purposes.</p>
+    <p>See <a href="https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/data-privacy#smartscreen">WebView2 and SmartScreen</a> and the <a href="https://privacy.microsoft.com/en-us/privacystatement">Microsoft Privacy Statement</a>. Each site and service sets its own data retention and deletion policies.</p>
+
+    <h2>Access and deletion</h2>
+    <ul>
+      <li>Press <kbd>Ctrl+H</kbd> to review history, remove entries, or clear the list. Alfa Browser trims older visits as the history file grows. Turning off history in Data and behavior leaves earlier records, tabs, and site data in place.</li>
+      <li>In Search settings, turn address bar suggestions off or select the dictionary alone. Remove vault entries under Passwords. Clear WebView2 passwords and autofill separately under Data and behavior.</li>
+      <li>Press <kbd>Ctrl+J</kbd> and select Clear completed to remove download records. Use File Explorer to delete the files themselves.</li>
+      <li>To remove the entire local profile, close the browser and uninstall the Microsoft Store edition in Windows app settings. If Reset is available under the app’s Advanced options, you can use it instead. Save anything important first. This also removes vault passwords. Separately downloaded files and records held by websites remain.</li>
+    </ul>
+
+    <h2>Contact the developer</h2>
+    <p>For privacy questions or requests to access, correct, or delete support correspondence, email <a href="mailto:masta144p@yandex.ru">masta144p@yandex.ru</a>. The developer receives your email address, message, and attachments to handle your request. Yandex provides the email service. Please leave out passwords and verification codes. The developer has no remote access to your local profile.</p>
+    <p><a href="https://masta144p.github.io/Alfa-Browser/">Project website</a> · <a href="#ru" lang="ru" hreflang="ru">Читать по-русски</a></p>
+  </article>
+</main>
+</body>
+</html>
