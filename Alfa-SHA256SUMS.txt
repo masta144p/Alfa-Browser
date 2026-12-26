@@ -1,2 +1,2 @@
-4fc05642aca5548c11554df7645b65af86a22acb6e7e8825ba292196e2f88e5a  Alfa-Setup-0.1.47.exe
-fac08282e190e8ce038e49f0ebde6fbf95709bb70c5ccaebcf287acf8b3ed45a  Alfa-Android-0.1.33.apk
+dc0065aaf0d7eff789f8f131261fc351b76070625c50bc44dec1dc1c9d61f7d2  Alfa-Setup-0.1.49.exe
+318bbdc9df0458ff69e188c1e2d87a49b989272b299d07f2320cf4dde401ed8f  Alfa-Android-0.1.35.apk

@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.47К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.47-android.0.1.33/Alfa-Setup-0.1.47.exe) |
-| Android 9+ | 0.1.33К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.47-android.0.1.33/Alfa-Android-0.1.33.apk) |
+| Windows x64 | 0.1.49К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.49-android.0.1.35/Alfa-Setup-0.1.49.exe) |
+| Android 9+ | 0.1.35К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.49-android.0.1.35/Alfa-Android-0.1.35.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.47-android.0.1.33) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.49-android.0.1.35) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,7 +26,7 @@
 <a id="ru"></a>
 ## Русский
 
-**Windows 0.1.47К** и **Android 0.1.33К**. В Яндексе, Google, DuckDuckGo и Brave Search исправили белые панели со светлым текстом в подсказках, истории и карточках сайтов. В поиске по картинкам и видео сделали заметнее фильтры и быстрые подсказки. При переключении разделов «Альфа» повторно применяет выбранный фон.
+**Windows 0.1.49К** и **Android 0.1.35К**. Подсказки меньше мигают при вводе запроса. В светлой и тёмной темах стало проще читать цены и рейтинги в карточках товаров. В Windows «Щит» убирает рекламные вставки в результатах поиска Яндекс Видео, в том числе при прокрутке. На Android улучшили контраст текста в быстрых ответах Яндекса и в меню сервисов.
 
 Обновиться можно через настройки «Альфы» в обычном окне без ТОР и ручного прокси. На Android нажми «Обновить» и подтверди установку в системном окне.
 
@@ -73,7 +73,7 @@
 <a id="en"></a>
 ## English
 
-**Windows 0.1.47К** and **Android 0.1.33К**. We fixed pale text on white suggestion panels, recent searches and site cards on Yandex, Google, DuckDuckGo and Brave Search. Filters and quick suggestions are clearer in image and video search. Alfa reapplies your chosen background when you switch sections.
+**Windows 0.1.49К** and **Android 0.1.35К**. Search suggestions flicker less as you type. Prices and ratings on product cards are easier to read in light and dark themes. On Windows, Shield removes ads from Yandex Video search results as you scroll. On Android, we improved text contrast in Yandex quick answers and the services menu.
 
 Check for updates in Alfa’s Settings in a regular window with Tor and manual proxy turned off. On Android, tap “Update” and confirm installation in the system dialog.
 
