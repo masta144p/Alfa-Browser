@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.49К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.49-android.0.1.35/Alfa-Setup-0.1.49.exe) |
-| Android 9+ | 0.1.35К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.49-android.0.1.35/Alfa-Android-0.1.35.apk) |
+| Windows x64 | 0.1.51К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.37/Alfa-Setup-0.1.51.exe) |
+| Android 9+ | 0.1.37К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.37/Alfa-Android-0.1.37.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.49-android.0.1.35) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.51-android.0.1.37) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,7 +26,7 @@
 <a id="ru"></a>
 ## Русский
 
-**Windows 0.1.49К** и **Android 0.1.35К**. Подсказки меньше мигают при вводе запроса. В светлой и тёмной темах стало проще читать цены и рейтинги в карточках товаров. В Windows «Щит» убирает рекламные вставки в результатах поиска Яндекс Видео, в том числе при прокрутке. На Android улучшили контраст текста в быстрых ответах Яндекса и в меню сервисов.
+**Windows 0.1.51К** и **Android 0.1.37К**. Теперь можно переименовать любую вкладку, даже защищённую. В Windows нажми F2, а на Android коснись карандаша в списке вкладок. Когда открыто много вкладок, «Альфа» быстрее переключается между ними, а на Android быстрее открывается и сам список. [Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
 
 Обновиться можно через настройки «Альфы» в обычном окне без ТОР и ручного прокси. На Android нажми «Обновить» и подтверди установку в системном окне.
 
@@ -73,7 +73,7 @@
 <a id="en"></a>
 ## English
 
-**Windows 0.1.49К** and **Android 0.1.35К**. Search suggestions flicker less as you type. Prices and ratings on product cards are easier to read in light and dark themes. On Windows, Shield removes ads from Yandex Video search results as you scroll. On Android, we improved text contrast in Yandex quick answers and the services menu.
+**Windows 0.1.51К** and **Android 0.1.37К**. You can now rename any tab, including a locked one. Press F2 on Windows or tap the pencil in the tab list on Android. Switching is faster when you have many tabs open. On Android, the tab list opens faster too. [How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
 
 Check for updates in Alfa’s Settings in a regular window with Tor and manual proxy turned off. On Android, tap “Update” and confirm installation in the system dialog.
 
