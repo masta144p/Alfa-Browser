@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.51К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.40/Alfa-Setup-0.1.51.exe) |
-| Android 9+ | 0.1.40К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.40/Alfa-Android-0.1.40.apk) |
+| Windows x64 | 0.1.51К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.41/Alfa-Setup-0.1.51.exe) |
+| Android 9+ | 0.1.41К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.41/Alfa-Android-0.1.41.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.51-android.0.1.40) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.51-android.0.1.41) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,7 +26,7 @@
 <a id="ru"></a>
 ## Русский
 
-В **Android 0.1.40К** фон темы покрывает карточки мобильного Яндекса целиком. На странице предупреждения «Альфа» показывает домен и по нажатию «Продолжить в текущем браузере» открывает HTTPS-адрес даже без скрипта Яндекса. При ошибке TLS под адресной строкой появляется сообщение. В **Windows 0.1.51К** нажми F2, чтобы переименовать вкладку. На Android коснись карандаша в списке вкладок. [Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
+В **Android 0.1.41К** «Альфа» поддерживает сертификаты Минцифры на всех сайтах без установки в систему. Карточки Яндекса и страница предупреждения используют твою тему. Приватные окна и окна с прокси сохраняют выбранные цвета. В **Windows 0.1.51К** нажми F2, чтобы переименовать вкладку. На Android коснись карандаша в списке вкладок. [Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
 
 Обновиться можно через настройки «Альфы» в обычном окне без ТОР и ручного прокси. На Android нажми «Обновить» и подтверди установку в системном окне.
 
@@ -73,7 +73,7 @@
 <a id="en"></a>
 ## English
 
-In **Android 0.1.40К**, the theme now covers entire Yandex mobile search cards. On the warning page, Alfa shows the destination domain and opens the HTTPS link when you tap Continue in this browser, even if the Yandex script fails. A message below the address bar alerts you to TLS errors. Press F2 in **Windows 0.1.51К** to rename a tab. On Android, tap the pencil in the tab list. [How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
+Alfa for **Android 0.1.41К** now supports certificates issued under the Russian Trusted Root CA on all sites, without installing a certificate on your device. Yandex result cards and its warning page follow your theme. Private and proxy windows keep your selected colors. Press F2 in **Windows 0.1.51К** to rename a tab. On Android, tap the pencil in the tab list. [How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
 
 Check for updates in Alfa’s Settings in a regular window with Tor and manual proxy turned off. On Android, tap “Update” and confirm installation in the system dialog.
 
