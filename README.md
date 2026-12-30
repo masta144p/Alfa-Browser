@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.51К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.43/Alfa-Setup-0.1.51.exe) |
-| Android 9+ | 0.1.43К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.51-android.0.1.43/Alfa-Android-0.1.43.apk) |
+| Windows x64 | 0.1.52К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.44/Alfa-Setup-0.1.52.exe) |
+| Android 9+ | 0.1.44К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.44/Alfa-Android-0.1.44.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.51-android.0.1.43) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.52-android.0.1.44) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -26,7 +26,11 @@
 <a id="ru"></a>
 ## Русский
 
-В **Android 0.1.43К** у «Щита на сайте» появился переключатель в стиле ТОРа. Название и домен теперь меняют цвет вместе с темой. Если сайт передал неполную цепочку сертификатов Минцифры, «Альфа» может дополнить её и передать Android для проверки. В **Windows 0.1.51К** нажми F2, чтобы переименовать вкладку. На Android коснись карандаша в списке вкладок. [Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
+В **Windows 0.1.52К** кнопка «Назад» сначала проходит по истории вкладки. Если сайт открыл ссылку в новой вкладке, ещё одно нажатие вернёт тебя на исходную, пока она открыта и не заблокирована. Перед запуском другого приложения «Альфа» спрашивает разрешение.
+
+В **Android 0.1.44К** исправили возврат к предыдущей вкладке и переходы внутри сайта. На узком экране стрелки «Назад» и «Вперёд» ищи в меню. Ссылки для звонков и почты можно открывать прямо из адресной строки.
+
+[Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
 
 Обновиться можно через настройки «Альфы» в обычном окне без ТОР и ручного прокси. На Android нажми «Обновить» и подтверди установку в системном окне.
 
@@ -73,7 +77,11 @@
 <a id="en"></a>
 ## English
 
-In Alfa for **Android 0.1.43К**, Site shield now uses the same switch as Tor. The label and domain follow your theme. When a site sends an incomplete Russian Trusted CA chain, Alfa can supply the missing intermediate for Android to verify. Press F2 in **Windows 0.1.51К** to rename a tab. On Android, tap the pencil in the tab list. [How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
+In **Windows 0.1.52К**, Back follows the current tab’s history first. If a site opened a link in a new tab, press Back once more to return to the original tab while it’s still open and unlocked. Alfa asks before opening another app.
+
+**Android 0.1.44К** fixes navigation within a site and returning to the previous tab. On narrow screens, look for Back and Forward in the menu. You can open phone and email links directly from the address bar.
+
+[How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
 
 Check for updates in Alfa’s Settings in a regular window with Tor and manual proxy turned off. On Android, tap “Update” and confirm installation in the system dialog.
 
