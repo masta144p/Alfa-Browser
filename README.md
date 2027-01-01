@@ -10,10 +10,10 @@
 
 | Платформа / Platform | Версия / Version | Установщик / Installer |
 | --- | --- | --- |
-| Windows x64 | 0.1.52К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.44/Alfa-Setup-0.1.52.exe) |
-| Android 9+ | 0.1.44К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.44/Alfa-Android-0.1.44.apk) |
+| Windows x64 | 0.1.52К | [Скачать EXE / Download EXE](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.45/Alfa-Setup-0.1.52.exe) |
+| Android 9+ | 0.1.45К | [Скачать APK / Download APK](https://github.com/masta144p/Alfa-Browser/releases/download/v0.1.52-android.0.1.45/Alfa-Android-0.1.45.apk) |
 
-[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.52-android.0.1.44) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
+[Описание выпуска / Release notes](https://github.com/masta144p/Alfa-Browser/releases/tag/v0.1.52-android.0.1.45) · [SHA-256](Alfa-SHA256SUMS.txt) · [Все версии / All releases](https://github.com/masta144p/Alfa-Browser/releases)
 
 ### Интерфейс Windows / Windows preview
 
@@ -28,7 +28,7 @@
 
 В **Windows 0.1.52К** кнопка «Назад» сначала проходит по истории вкладки. Если сайт открыл ссылку в новой вкладке, ещё одно нажатие вернёт тебя на исходную, пока она открыта и не заблокирована. Перед запуском другого приложения «Альфа» спрашивает разрешение.
 
-В **Android 0.1.44К** исправили возврат к предыдущей вкладке и переходы внутри сайта. На узком экране стрелки «Назад» и «Вперёд» ищи в меню. Ссылки для звонков и почты можно открывать прямо из адресной строки.
+В **Android 0.1.45К** «Альфа» обновляет оформление при переходах без перезагрузки страницы и при поздней загрузке стилей и содержимого. Изображения, видео и PDF сохраняют исходный вид. После выхода из полноэкранного режима оформление страницы восстанавливается. При прокрутке браузер реже пересчитывает стили.
 
 [Как переименовать вкладку и скрыть её название](https://masta144p.github.io/Alfa-Browser/tab-lock.html#rename)
 
@@ -79,7 +79,7 @@
 
 In **Windows 0.1.52К**, Back follows the current tab’s history first. If a site opened a link in a new tab, press Back once more to return to the original tab while it’s still open and unlocked. Alfa asks before opening another app.
 
-**Android 0.1.44К** fixes navigation within a site and returning to the previous tab. On narrow screens, look for Back and Forward in the menu. You can open phone and email links directly from the address bar.
+**Android 0.1.45К** updates the theme when you navigate without reloading the page and when styles or content load later. Images, videos and PDFs keep their original appearance. Alfa restores the page theme when you exit full screen and recalculates styles less often as you scroll.
 
 [How to rename a tab and hide its name](https://masta144p.github.io/Alfa-Browser/tab-lock-en.html#rename)
 
